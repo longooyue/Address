@@ -1,4 +1,4 @@
-# Shadowrocket: 2026-11-24 21:59:24
+# 更新日期: 2026-11-29 
 [General]
 # Shadowrocket 打开 HTTPS 解密方法：
 # 1、点击“配置文件”后面 ⓘ > HTTPS 解密 > 证书 > 生成新的 CA 证书 > 安装证书。
@@ -19,7 +19,7 @@ dns-server = https://doh.pub/dns-query,https://dns.alidns.com/dns-query,223.5.5.
 fallback-dns-server = system
 
 # 启用 IPv6 支持。
-ipv6 = true
+ipv6 = false
 
 # 首选 IPv6。
 prefer-ipv6 = false
