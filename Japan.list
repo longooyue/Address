@@ -100,6 +100,15 @@ RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/r
 # 国内漏网补充直连
 DOMAIN-SUFFIX,ihr360.com,DIRECT
 DOMAIN-SUFFIX,sptcc.com,DIRECT
+# 国内漏网补充直连淘宝检测
+DOMAIN-SUFFIX,aliapp.org,DIRECT
+DOMAIN-SUFFIX,tbcache.com,DIRECT
+DOMAIN-SUFFIX,tmall.com,DIRECT
+DOMAIN-SUFFIX,etao.com,DIRECT
+DOMAIN-SUFFIX,tao.co,DIRECT
+DOMAIN-SUFFIX,mmstat.com,DIRECT
+DOMAIN-SUFFIX,cnzz.com,DIRECT
+DOMAIN-SUFFIX,umeng.com,DIRECT
 
 # 新加坡定制
 DOMAIN-SUFFIX,lit.link,新加坡节点
