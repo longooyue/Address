@@ -1,4 +1,4 @@
-# Shadowrocket: 2026-12-02 08:29:18
+# Shadowrocket: 2026-12-02 09:05:00
 [General]
 # Shadowrocket 打开 HTTPS 解密方法：
 # 1、点击“配置文件”后面 ⓘ > HTTPS 解密 > 证书 > 生成新的 CA 证书 > 安装证书。
@@ -13,7 +13,7 @@ skip-proxy = 192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,localhost,*.local,captive.a
 tun-excluded-routes = 10.0.0.0/8, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12, 192.0.0.0/24, 192.0.2.0/24, 192.88.99.0/24, 192.168.0.0/16, 198.51.100.0/24, 203.0.113.0/24, 224.0.0.0/4, 255.255.255.255/32, 239.255.255.250/32, ff02::fb/128
 
 # DNS 覆写。使用普通 DNS 或加密 DNS（如 DoH、DoQ、DoT 等）覆盖默认的系统 DNS。填 system 表示使用系统 DNS。
-dns-server = https://doh.pub/dns-query,https://dns.alidns.com/dns-query,223.5.5.5,119.29.29.29
+dns-server = https://dns.alidns.com/dns-query,223.5.5.5,119.29.29.29
 
 # 备用 DNS。当覆写 DNS 查询失败或查询时间超过 2 秒，Shadowrocket 会自动回退备用 DNS。
 fallback-dns-server = system
@@ -25,7 +25,7 @@ ipv6 = false
 prefer-ipv6 = false
 
 # 直连的域名类规则使用系统 DNS 进行查询。
-dns-direct-system = false
+dns-direct-system = true
 
 # ping 数据包自动回复。
 icmp-auto-reply = true
@@ -97,6 +97,11 @@ RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/r
 # ==========================================
 # 个人自建维护区（小众站点 / 定制分流）
 # ==========================================
+# 国内漏网补充直连
+DOMAIN-SUFFIX,ihr360.com,DIRECT
+DOMAIN-SUFFIX,sptcc.com,DIRECT
+
+# 新加坡定制
 DOMAIN-SUFFIX,lit.link,新加坡节点
 
 # SHOWROOM
