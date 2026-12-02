@@ -105,7 +105,7 @@ DOMAIN-SUFFIX,sptcc.com,DIRECT
 DOMAIN-SUFFIX,lit.link,新加坡节点
 
 # SHOWROOM
-DOMAIN-SUFFIX,podcast.apple.com,日本节点
+DOMAIN-SUFFIX,podcasts.apple.com,日本节点
 
 # SHOWROOM
 DOMAIN-SUFFIX,webrtc-dk.tliveplay.com,日本节点
