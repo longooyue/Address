@@ -94,6 +94,8 @@ RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/r
 # 国内漏网补充直连
 DOMAIN-SUFFIX,ihr360.com,DIRECT
 DOMAIN-SUFFIX,sptcc.com,DIRECT
+DOMAIN-SUFFIX,c2c.cdn.weixin.qq.com,DIRECT
+
 # 国内漏网补充直连淘宝检测
 DOMAIN-SUFFIX,aliapp.org,DIRECT
 DOMAIN-SUFFIX,tbcache.com,DIRECT
